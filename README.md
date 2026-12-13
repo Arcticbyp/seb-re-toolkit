@@ -73,3 +73,9 @@ One non ai generated part though, even with correct BSTR signatures and LoadLibr
 ## License
 
 MIT
+
+## Credits
+
+* **Website:** [arcticai.one](https://arcticai.one)
+* **GitHub:** [arcticdev00](https://github.com/arcticdev00)
+* **Discord:** [Join the server](https://discord.gg/GyBxnYZsXN)
